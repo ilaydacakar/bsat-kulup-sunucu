@@ -1,2 +1,2 @@
-drwxr-xr-x 1 root root 4096 Nov 27 22:02 /srv/kulup
+drwxrwxr-x 1 ilaydacakar kulup 4096 Nov 27 22:02 /srv/kulup
 kulup:x:1001:ilaydacakar
