@@ -1,1 +1,1 @@
-enabled
+ * nginx is running
