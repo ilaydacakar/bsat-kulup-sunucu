@@ -1,0 +1,4 @@
+total 4.0K
+-rw-r--r-- 1 ilaydacakar ilaydacakar 460 Nov 28 18:56 kulup-2026-11-28.tar.gz
+srv/kulup/
+srv/kulup/index.html
