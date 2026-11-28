@@ -1,0 +1,2 @@
+*/5 * * * * /home/ilaydacakar/kulup-sunucu/duyuru.sh
+-rwxr-xr-x 1 ilaydacakar ilaydacakar 544 Nov 28 17:22 duyuru.sh
