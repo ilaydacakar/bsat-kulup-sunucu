@@ -1,1 +1,6 @@
- * nginx is running
+● nginx.service - A high performance web server and a reverse proxy server
+     Loaded: loaded (/lib/systemd/system/nginx.service; enabled; vendor preset: enabled)
+     Active: active (running) since Sun 2026-11-29 15:31:13 +03; 15s ago
+       Docs: man:nginx(8)
+    Process: 675 ExecStartPre=/usr/sbin/nginx -t -q -g daemon on; master_process on; (code=exited, status=0/SUCCESS)
+enabled
