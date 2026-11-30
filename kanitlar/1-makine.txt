@@ -1,19 +1,8 @@
                total        used        free      shared  buff/cache   available
-Mem:            23Gi       6.3Gi        17Gi        17Mi       223Mi        17Gi
-Swap:           59Gi          0B        59Gi
+Mem:            11Gi       461Mi        10Gi       4.0Mi       582Mi        10Gi
+Swap:          3.0Gi          0B       3.0Gi
 Filesystem      Size  Used Avail Use% Mounted on
-rootfs          477G  128G  349G  27% /
-none            477G  128G  349G  27% /dev
-none            477G  128G  349G  27% /run
-none            477G  128G  349G  27% /run/lock
-none            477G  128G  349G  27% /run/shm
-none            477G  128G  349G  27% /run/user
-tmpfs           477G  128G  349G  27% /sys/fs/cgroup
-C:\             477G  128G  349G  27% /mnt/c
+/dev/sdd        251G  1.5G  237G   1% /
 8
-eth0             169.254.126.203/16 fe80::34f7:55a3:10a6:cb20/64 
-eth1             169.254.249.3/16 fe80::425a:97d6:21b5:a1d0/64 
-lo               127.0.0.1/8 ::1/128 
-wifi0            192.168.1.110/24 2a00:1d34:4b7a:8000:40e5:bb5a:149d:aa6b/64 2a00:1d34:4b7a:8000:e54b:7fb6:c68d:f78f/128 fe80::1ab4:6d38:eb77:e120/64 
-wifi1            169.254.192.13/16 fe80::fc52:db0a:b8e8:60cd/64 
-wifi2            169.254.150.69/16 fe80::3cfe:546:8b8:9801/64 
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+eth0             UP             172.21.110.92/20 fe80::215:5dff:fe4b:1e6c/64 
