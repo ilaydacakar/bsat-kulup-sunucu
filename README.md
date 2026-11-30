@@ -5,16 +5,16 @@
 
 ## Adımlarda Yapılanlar
 
-- **Adım 0:** GitHub üzerinde herkese açık `bsat-kulup-sunucu` deposunu açtım, SSH anahtarımı tanımlayıp depoyu Ubuntu ortamına klonladım ve `kanitlar/` klasörünü oluşturdum.
-- **Adım 1:** `free`, `df`, `nproc` ve `ip` komutlarını kullanarak sistemin bellek, disk doluluk oranı, işlemci çekirdek sayısı ve ağ arayüzü bilgilerini kontrol edip kaydettim.
-- **Adım 2:** `kulup` grubunu oluşturup kullanıcımı bu gruba ekledim; `/srv/kulup` klasörünü açıp sahipliğini ve `drwxrwxr-x` erişim izinlerini ayarladım.
-- **Adım 3:** Nginx web sunucusunu kurdum, yapılandırma dosyasında portu `8031` ve kök dizini `/srv/kulup` olarak değiştirip servisi çalıştırdım.
-- **Adım 4:** `duyurular.txt` dosyasındaki satırları okuyup `/srv/kulup/index.html` sayfasını üreten `duyuru.sh` betiğini tamamladım, çalıştırma izni verdim ve `crontab` ile her 5 dakikada bir çalışacak şekilde ayarladım.
-- **Adım 5:** `ss` ile `8031` portunun dinlendiğini doğruladım; `curl -I` ve tarayıcı üzerinden istek atarak sayfanın `200 OK` yanıtıyla açıldığını test ettim.
-- **Adım 6:** `journalctl` ve `tail` komutlarıyla Nginx servis günlüğü ile `/var/log/nginx/access.log` erişim günlüğünün son 5 satırını alıp istek kayıtlarını inceledim.
-- **Adım 7:** Ev dizinimde `yedek` klasörü oluşturup `/srv/kulup` dizinini `tar` ile tarihli `.tar.gz` arşivine yedekledim ve arşivin içeriğini açmadan listeledim.
-- **Adım 8:** Tüm adımların kanıtlarını ayrı kayıtlar halinde GitHub'a gönderdim ve proje özetini `README.md` dosyasına yazdım.
+- **Adım 0:** GitHub'da herkese açık `bsat-kulup-sunucu` deposunu oluşturdum, SSH anahtarımı ekleyip depoyu Ubuntu'ya klonladım ve `kanitlar/` klasörünü açtım.
+- **Adım 1:** `free`, `df`, `nproc` ve `ip` komutlarıyla bilgisayarın bellek, disk durumu, çekirdek sayısı ve IP bilgilerini kontrol edip kaydettim.
+- **Adım 2:** `kulup` grubunu oluşturup kendi kullanıcımı gruba ekledim; `/srv/kulup` klasörünü açarak sahipliğini ve `drwxrwxr-x` izinlerini ayarladım.
+- **Adım 3:** Nginx'i kurdum, ayar dosyasından portu `8031` ve kök klasörü `/srv/kulup` olarak değiştirip servisi başlattım.
+- **Adım 4:** `duyurular.txt` dosyasındaki duyuruları okuyup `/srv/kulup/index.html` sayfasını oluşturan `duyuru.sh` betiğini tamamladım, çalıştırma izni verdim ve `crontab` ile 5 dakikada bir çalışacak şekilde ayarladım.
+- **Adım 5:** `ss` ile `8031` portunun dinlendiğini kontrol ettim; `curl -I` ve tarayıcıdan istek atarak sayfanın `200 OK` koduyla açıldığını gördüm.
+- **Adım 6:** `journalctl` ve `tail` komutlarıyla Nginx servis günlüğünün ve erişim günlüğünün (`access.log`) son 5 satırını alıp istekleri inceledim.
+- **Adım 7:** Ev dizinimde `yedek` klasörü oluşturup `/srv/kulup` klasörünü `tar` ile tarihli `.tar.gz` arşivine yedekledim ve içeriğini listeledim.
+- **Adım 8:** Tüm adımların çıktılarını ayrı commit'ler halinde GitHub'a yükledim ve yaptığım işlemleri `README.md` dosyasında özetledim.
 
 ## Yapay Zekâ Kullanımı
 
-Yapay zekâ aracını; kabuk betiğindeki eksik satırların sözdizimini kontrol etmek, WSL ortamında `systemd` kapalı olduğu için karşılaştığım servis/izin hatalarını çözmek ve ürettiğim kanıt çıktılarının ödev isterlerine uygunluğunu doğrulamak için kullandım. Komutların tamamını terminalde kendim çalıştırıp çıktılarını inceledim.
+Yapay zekâyı `duyuru.sh` betiğindeki eksik satırları tamamlarken, WSL'de `systemd` kapalı olduğu için yaşadığım servis hatalarını çözerken ve aldığım komut çıktılarının ödeve uygun olup olmadığını kontrol ederken kullandım. Tüm komutları terminalde kendim çalıştırıp sonuçlarını inceledim.
